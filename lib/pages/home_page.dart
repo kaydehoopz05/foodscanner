@@ -1,4 +1,6 @@
-'''class MyHomePage extends StatefulWidget {
+import 'package:material_ui/material_ui.dart';
+
+class MyHomePage extends StatefulWidget {
   const MyHomePage({super.key});
 
   @override
@@ -393,4 +395,3 @@ class _RecentScan extends StatelessWidget {
     );
   }
 }
-'''

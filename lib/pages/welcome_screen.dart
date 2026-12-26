@@ -1,3 +1,5 @@
+import 'package:foodscanner/pages/signup_page.dart';
+import 'package:foodscanner/pages/login_page.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:foodscanner/widgets/custom_scaffold.dart';
 
@@ -7,7 +9,40 @@ class WelcomeScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return CustomScaffold(
-      child: const Text('Welcome to your Food Tracker & Scanner'),
+      child: Column(
+        mainAxisAlignment: MainAxisAlignment.center,
+        children: [
+          const Text(
+            'Welcome to your Food Tracker & Scanner',
+            style: TextStyle(fontSize: 24, fontWeight: FontWeight.bold),
+            textAlign: TextAlign.center,
+          ),
+          const SizedBox(height: 40),
+          ElevatedButton(
+          onPressed: () {
+            Navigator.push(
+              context,
+              MaterialPageRoute(
+                builder: (context) => const SignUpPage(),
+              ),
+            );
+          },
+            child: const Text('Sign Up'),
+          ),
+                    const SizedBox(height: 40),
+          ElevatedButton(
+          onPressed: () {
+            Navigator.push(
+              context,
+              MaterialPageRoute(
+                builder: (context) => const LogInPage(),
+              ),
+            );
+          },
+            child: const Text('Log In'),
+          ),
+        ],
+      )
     );
   }
 }

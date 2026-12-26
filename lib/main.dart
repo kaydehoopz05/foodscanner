@@ -1,5 +1,5 @@
 import 'package:material_ui/material_ui.dart';
-import 'package:foodscanner/welcome_screen.dart';
+import 'package:foodscanner/pages/welcome_screen.dart';
 
 void main() {
   runApp(const MyApp());

@@ -1,7 +1,8 @@
 import 'package:material_ui/material_ui.dart';
 
 class CustomScaffold extends StatelessWidget {
-  const CustomScaffold({super.key});
+  const CustomScaffold({super.key, required this.child});
+  final Widget? child;
 
   @override
   Widget build(BuildContext context) {
@@ -18,9 +19,8 @@ class CustomScaffold extends StatelessWidget {
                 fit: BoxFit.cover,
                 width: double.infinity,
                 height: double.infinity,),
-              const SafeArea(
-                child: Text(
-                  'Welcome to your Food Tracker & Scanner'),
+               SafeArea(
+                child: child!,
               ),
             ],
           ),

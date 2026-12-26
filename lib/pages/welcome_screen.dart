@@ -6,6 +6,8 @@ class WelcomeScreen extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return CustomScaffold();
+    return CustomScaffold(
+      child: const Text('Welcome to your Food Tracker & Scanner'),
+    );
   }
 }

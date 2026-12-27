@@ -1,7 +1,5 @@
 import 'package:material_ui/material_ui.dart';
 import 'package:foodscanner/constants/constants.dart';
-import 'package:foodscanner/pages/home_page.dart';
-import 'package:foodscanner/pages/signup_page.dart';
 import 'package:foodscanner/pages/welcome_screen.dart';
 
 class NavDrawer extends StatelessWidget {
@@ -44,36 +42,26 @@ class NavDrawer extends StatelessWidget {
             const SizedBox(height: 8),
             _DrawerItem(
               icon: Icons.home_outlined,
-              label: 'Home',
+              label: 'Scan Meals',
               onTap: () {
-                Navigator.pushAndRemoveUntil(
+                '''Navigator.pushAndRemoveUntil(
                   context,
-                  MaterialPageRoute(builder: (context) => const MyHomePage()),
+                  MaterialPageRoute(builder: (context) => const ),
                   (route) => false,
-                );
+                );''';
               },
             ),
             _DrawerItem(
               icon: Icons.waving_hand_outlined,
-              label: 'Welcome',
+              label: 'View Meals',
               onTap: () {
-                Navigator.pushAndRemoveUntil(
+                '''Navigator.pushAndRemoveUntil(
                   context,
                   MaterialPageRoute(
-                    builder: (context) => const WelcomeScreen(),
+                    builder: (context) => const ,
                   ),
                   (route) => false,
-                );
-              },
-            ),
-            _DrawerItem(
-              icon: Icons.person_add_outlined,
-              label: 'Sign Up',
-              onTap: () {
-                Navigator.push(
-                  context,
-                  MaterialPageRoute(builder: (context) => const SignUpPage()),
-                );
+                );''';
               },
             ),
             _DrawerItem(

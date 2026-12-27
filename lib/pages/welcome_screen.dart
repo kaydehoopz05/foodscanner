@@ -1,5 +1,7 @@
 import 'package:foodscanner/pages/signup_page.dart';
+// ignore: unused_import
 import 'package:foodscanner/pages/login_page.dart';
+import 'package:foodscanner/pages/home_page.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:foodscanner/widgets/custom_scaffold.dart';
 
@@ -35,11 +37,11 @@ class WelcomeScreen extends StatelessWidget {
             Navigator.push(
               context,
               MaterialPageRoute(
-                builder: (context) => const LogInPage(),
+                builder: (context) => const MyHomePage(),
               ),
             );
           },
-            child: const Text('Log In'),
+            child: const Text('Temp Home Screen'),
           ),
         ],
       )

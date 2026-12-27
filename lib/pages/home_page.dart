@@ -1,4 +1,5 @@
 import 'package:material_ui/material_ui.dart';
+import 'package:foodscanner/widgets/nav_drawer.dart';
 
 class MyHomePage extends StatefulWidget {
   const MyHomePage({super.key});
@@ -13,6 +14,7 @@ class _MyHomePageState extends State<MyHomePage> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
+      drawer: const NavDrawer(),
       body: SafeArea(
         child: SingleChildScrollView(
           padding: const EdgeInsets.fromLTRB(20, 18, 20, 24),
@@ -21,16 +23,17 @@ class _MyHomePageState extends State<MyHomePage> {
             children: [
               Row(
                 children: [
-                  Container(
-                    width: 48,
-                    height: 48,
-                    decoration: const BoxDecoration(
-                      color: Color(0xFFE1E9DF),
-                      shape: BoxShape.circle,
-                    ),
-                    child: const Icon(
-                      Icons.favorite_outline,
-                      color: Color(0xFF4F7D63),
+                  Builder(
+                    builder: (context) => IconButton(
+                      onPressed: Scaffold.of(context).openDrawer,
+                      style: IconButton.styleFrom(
+                        backgroundColor: const Color(0xFFE1E9DF),
+                        minimumSize: const Size(48, 48),
+                      ),
+                      icon: const Icon(
+                        Icons.menu_rounded,
+                        color: Color(0xFF4F7D63),
+                      ),
                     ),
                   ),
                   const SizedBox(width: 12),
@@ -139,10 +142,7 @@ class _MyHomePageState extends State<MyHomePage> {
               const SizedBox(height: 26),
               const Text(
                 'Today',
-                style: TextStyle(
-                  fontSize: 19,
-                  fontWeight: FontWeight.w700,
-                ),
+                style: TextStyle(fontSize: 19, fontWeight: FontWeight.w700),
               ),
               const SizedBox(height: 12),
               const Row(
@@ -182,10 +182,7 @@ class _MyHomePageState extends State<MyHomePage> {
                       ),
                     ),
                   ),
-                  TextButton(
-                    onPressed: () {},
-                    child: const Text('See all'),
-                  ),
+                  TextButton(onPressed: () {}, child: const Text('See all')),
                 ],
               ),
               const SizedBox(height: 4),
@@ -231,10 +228,7 @@ class _MyHomePageState extends State<MyHomePage> {
               selectedIcon: Icon(Icons.document_scanner),
               label: 'Scan',
             ),
-            NavigationDestination(
-              icon: Icon(Icons.history),
-              label: 'History',
-            ),
+            NavigationDestination(icon: Icon(Icons.history), label: 'History'),
             NavigationDestination(
               icon: Icon(Icons.person_outline),
               selectedIcon: Icon(Icons.person),

@@ -18,27 +18,24 @@ class NavDrawer extends StatelessWidget {
             Container(
               padding: const EdgeInsets.fromLTRB(16, 24, 16, 16),
               decoration: const BoxDecoration(color: foodScannerLightRed),
-              child: Row(
+              child: const Row(
                 children: [
-                  const CircleAvatar(
+                  CircleAvatar(
                     backgroundColor: Colors.white,
                     child: Icon(
                       Icons.eco_outlined,
                       color: foodScannerLightBlue,
                     ),
                   ),
-                  const SizedBox(width: 12),
+                  SizedBox(width: 12),
                   Expanded(
-                    decoration: BoxDecoration(
-                        gradient: const LinearGradient(
-                          colors: [foodScannerWhite, foodScannerLightBlue],
-                          begin: Alignment.topLeft,
-                          end: Alignment.bottomRight,
-                        ),
-                        borderRadius: BorderRadius.circular(20),
-                      ),
                     child: Text(
                       'Food Scanner',
+                      style: TextStyle(
+                        color: Colors.white,
+                        fontSize: 20,
+                        fontWeight: FontWeight.bold,
+                      ),
                     ),
                   ),
                 ],

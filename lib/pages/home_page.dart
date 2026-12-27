@@ -46,7 +46,7 @@ class _MyHomePageState extends State<MyHomePage> {
                           'Hello',
                           style: TextStyle(
                             fontSize: 14,
-                            color: foodScannerLightBlue,
+                            color: foodScannerBlack,
                           ),
                         ),
                         SizedBox(height: 2),
@@ -76,7 +76,7 @@ class _MyHomePageState extends State<MyHomePage> {
                 padding: const EdgeInsets.all(22),
                 decoration: BoxDecoration(
                   gradient: const LinearGradient(
-                    colors: [foodScannerLightBlue, foodScannerLightRed],
+                    colors: [foodScannerLightRed, foodScannerDarkRed],
                     begin: Alignment.topLeft,
                     end: Alignment.bottomRight,
                   ),
@@ -100,7 +100,7 @@ class _MyHomePageState extends State<MyHomePage> {
                         ),
                         Icon(
                           Icons.eco_outlined,
-                          color: foodScannerLightBlue,
+                          color: foodScannerWhite,
                           size: 38,
                         ),
                       ],
@@ -109,7 +109,7 @@ class _MyHomePageState extends State<MyHomePage> {
                     const Text(
                       'Scan your meal to check if it fits your heart health goals.',
                       style: TextStyle(
-                        color: foodScannerLightBlue,
+                        color: foodScannerWhite,
                         fontSize: 14,
                         height: 1.45,
                       ),
@@ -121,7 +121,7 @@ class _MyHomePageState extends State<MyHomePage> {
                         onPressed: () {},
                         style: FilledButton.styleFrom(
                           backgroundColor: foodScannerWhite,
-                          foregroundColor: foodScannerLightBlue,
+                          foregroundColor: foodScannerBlack,
                           padding: const EdgeInsets.symmetric(vertical: 16),
                           shape: RoundedRectangleBorder(
                             borderRadius: BorderRadius.circular(14),
@@ -131,6 +131,7 @@ class _MyHomePageState extends State<MyHomePage> {
                         label: const Text(
                           'Scan your meal',
                           style: TextStyle(
+                            color: foodScannerBlack,
                             fontSize: 16,
                             fontWeight: FontWeight.w700,
                           ),

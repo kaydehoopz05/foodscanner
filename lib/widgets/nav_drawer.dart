@@ -1,7 +1,6 @@
 import 'package:material_ui/material_ui.dart';
 import 'package:foodscanner/constants/constants.dart';
 import 'package:foodscanner/pages/home_page.dart';
-import 'package:foodscanner/pages/login_page.dart';
 import 'package:foodscanner/pages/signup_page.dart';
 import 'package:foodscanner/pages/welcome_screen.dart';
 
@@ -79,12 +78,36 @@ class NavDrawer extends StatelessWidget {
             ),
             _DrawerItem(
               icon: Icons.login_outlined,
-              label: 'Log In',
-              onTap: () {
-                Navigator.push(
-                  context,
-                  MaterialPageRoute(builder: (context) => const LogInPage()),
+              label: 'Log Out',
+              onTap: () async {
+                final shouldLogOut = await showDialog<bool>(
+                  context: context,
+                  builder: (context) => AlertDialog(
+                    backgroundColor: foodScannerLightBlue,
+                    title: const Text('Log Out?'),
+                    content: const Text('Would you like to log out?'),
+                    actions: [
+                      TextButton(
+                        onPressed: () => Navigator.pop(context, true),
+                        child: const Text('Yes'),
+                      ),
+                      TextButton(
+                        onPressed: () => Navigator.pop(context, false),
+                        child: const Text('No'),
+                      ),
+                    ],
+                  ),
                 );
+
+                if (shouldLogOut == true && context.mounted) {
+                  Navigator.pushAndRemoveUntil(
+                    context,
+                    MaterialPageRoute(
+                      builder: (context) => const WelcomeScreen(),
+                    ),
+                    (route) => false,
+                  );
+                }
               },
             ),
           ],

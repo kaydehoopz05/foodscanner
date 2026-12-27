@@ -1,3 +1,4 @@
+import 'package:foodscanner/constants/constants.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:foodscanner/widgets/nav_drawer.dart';
 
@@ -27,12 +28,12 @@ class _MyHomePageState extends State<MyHomePage> {
                     builder: (context) => IconButton(
                       onPressed: Scaffold.of(context).openDrawer,
                       style: IconButton.styleFrom(
-                        backgroundColor: const Color(0xFFE1E9DF),
+                        backgroundColor: foodScannerLightRed,
                         minimumSize: const Size(48, 48),
                       ),
                       icon: const Icon(
                         Icons.menu_rounded,
-                        color: Color(0xFF4F7D63),
+                        color: foodScannerWhite,
                       ),
                     ),
                   ),
@@ -45,7 +46,7 @@ class _MyHomePageState extends State<MyHomePage> {
                           'Hello',
                           style: TextStyle(
                             fontSize: 14,
-                            color: Color(0xFF7A817C),
+                            color: foodScannerLightBlue,
                           ),
                         ),
                         SizedBox(height: 2),
@@ -62,8 +63,8 @@ class _MyHomePageState extends State<MyHomePage> {
                   IconButton(
                     onPressed: () {},
                     style: IconButton.styleFrom(
-                      backgroundColor: Colors.white,
-                      side: const BorderSide(color: Color(0xFFE6E8E2)),
+                      backgroundColor: foodScannerWhite,
+                      side: const BorderSide(color: foodScannerLightBlue),
                     ),
                     icon: const Icon(Icons.notifications_none_rounded),
                   ),
@@ -75,7 +76,7 @@ class _MyHomePageState extends State<MyHomePage> {
                 padding: const EdgeInsets.all(22),
                 decoration: BoxDecoration(
                   gradient: const LinearGradient(
-                    colors: [Color(0xFF668B72), Color(0xFF466B55)],
+                    colors: [foodScannerLightBlue, foodScannerLightRed],
                     begin: Alignment.topLeft,
                     end: Alignment.bottomRight,
                   ),
@@ -99,7 +100,7 @@ class _MyHomePageState extends State<MyHomePage> {
                         ),
                         Icon(
                           Icons.eco_outlined,
-                          color: Color(0xFFDCE7D9),
+                          color: foodScannerLightBlue,
                           size: 38,
                         ),
                       ],
@@ -108,7 +109,7 @@ class _MyHomePageState extends State<MyHomePage> {
                     const Text(
                       'Scan your meal to check if it fits your heart health goals.',
                       style: TextStyle(
-                        color: Color(0xFFEAF0E8),
+                        color: foodScannerLightBlue,
                         fontSize: 14,
                         height: 1.45,
                       ),
@@ -119,8 +120,8 @@ class _MyHomePageState extends State<MyHomePage> {
                       child: FilledButton.icon(
                         onPressed: () {},
                         style: FilledButton.styleFrom(
-                          backgroundColor: Colors.white,
-                          foregroundColor: const Color(0xFF466B55),
+                          backgroundColor: foodScannerWhite,
+                          foregroundColor: foodScannerLightBlue,
                           padding: const EdgeInsets.symmetric(vertical: 16),
                           shape: RoundedRectangleBorder(
                             borderRadius: BorderRadius.circular(14),
@@ -150,8 +151,8 @@ class _MyHomePageState extends State<MyHomePage> {
                   Expanded(
                     child: _StatCard(
                       icon: Icons.favorite_border,
-                      iconColor: Color(0xFFB96A60),
-                      backgroundColor: Color(0xFFF1E6E3),
+                      iconColor: foodScannerLightRed,
+                      backgroundColor: foodScannerWhite,
                       label: 'Salt Intake',
                       value: '2.4g',
                       detail: 'Good',
@@ -161,8 +162,8 @@ class _MyHomePageState extends State<MyHomePage> {
                   Expanded(
                     child: _StatCard(
                       icon: Icons.restaurant_outlined,
-                      iconColor: Color(0xFF5C7F64),
-                      backgroundColor: Color(0xFFE5ECE4),
+                      iconColor: foodScannerLightBlue,
+                      backgroundColor: foodScannerWhite,
                       label: 'Foods logged',
                       value: '2',
                       detail: 'Today',
@@ -190,15 +191,15 @@ class _MyHomePageState extends State<MyHomePage> {
                 name: 'Greek Yogurt',
                 subtitle: 'Low sodium · 12g protein',
                 score: 'Excellent',
-                scoreColor: Color(0xFF5C7F64),
+                scoreColor: foodScannerLightBlue,
                 icon: Icons.breakfast_dining_outlined,
               ),
-              const Divider(height: 1, color: Color(0xFFE8EAE4)),
+              const Divider(height: 1, color: foodScannerLightBlue),
               const _RecentScan(
                 name: 'Whole Grain Bread',
                 subtitle: 'High fiber · Moderate sodium',
                 score: 'Good',
-                scoreColor: Color(0xFFA27A42),
+                scoreColor: foodScannerLightRed,
                 icon: Icons.bakery_dining_outlined,
               ),
             ],
@@ -207,7 +208,7 @@ class _MyHomePageState extends State<MyHomePage> {
       ),
       bottomNavigationBar: Container(
         decoration: const BoxDecoration(
-          border: Border(top: BorderSide(color: Color(0xFFE7E9E2))),
+          border: Border(top: BorderSide(color: foodScannerLightBlue)),
         ),
         child: NavigationBar(
           selectedIndex: _selectedIndex,

@@ -11,6 +11,8 @@ class _CameraScreenState extends State<CameraScreen> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
+      appBar: AppBar(title: const Text('Scan your meal')),
+      body: const Center(child: Text('Camera preview will appear here.')),
     );
   }
 }

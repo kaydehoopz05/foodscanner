@@ -1,3 +1,4 @@
+import 'package:foodscanner/constants/constants.dart';
 import 'package:foodscanner/pages/signup_page.dart';
 // ignore: unused_import
 import 'package:foodscanner/pages/login_page.dart';
@@ -12,39 +13,59 @@ class WelcomeScreen extends StatelessWidget {
   Widget build(BuildContext context) {
     return CustomScaffold(
       child: Column(
-        mainAxisAlignment: MainAxisAlignment.center,
+        mainAxisAlignment: MainAxisAlignment.start,
         children: [
           const Text(
             'Welcome to your Food Tracker & Scanner',
-            style: TextStyle(fontSize: 24, fontWeight: FontWeight.bold),
+            style: TextStyle(
+              fontSize: 24,
+              fontWeight: FontWeight.bold,
+              color: foodScannerLightBlue,
+            ),
             textAlign: TextAlign.center,
           ),
           const SizedBox(height: 40),
-          ElevatedButton(
-          onPressed: () {
-            Navigator.push(
-              context,
-              MaterialPageRoute(
-                builder: (context) => const SignUpPage(),
+          SizedBox(
+            width: double.infinity,
+            child: ElevatedButton(
+              onPressed: () {
+                Navigator.push(
+                  context,
+                  MaterialPageRoute(builder: (context) => const SignUpPage()),
+                );
+              },
+              style: ElevatedButton.styleFrom(
+                elevation: 3,
+                padding: const EdgeInsets.symmetric(vertical: 18),
+                shape: RoundedRectangleBorder(
+                  borderRadius: BorderRadius.circular(8),
+                ),
               ),
-            );
-          },
-            child: const Text('Sign Up'),
+              child: const Text('Sign Up'),
+            ),
           ),
-                    const SizedBox(height: 40),
-          ElevatedButton(
-          onPressed: () {
-            Navigator.push(
-              context,
-              MaterialPageRoute(
-                builder: (context) => const MyHomePage(),
+          const SizedBox(height: 40),
+          SizedBox(
+            width: double.infinity,
+            child: ElevatedButton(
+              onPressed: () {
+                Navigator.push(
+                  context,
+                  MaterialPageRoute(builder: (context) => const MyHomePage()),
+                );
+              },
+              style: ElevatedButton.styleFrom(
+                elevation: 3,
+                padding: const EdgeInsets.symmetric(vertical: 18),
+                shape: RoundedRectangleBorder(
+                  borderRadius: BorderRadius.circular(8),
+                ),
               ),
-            );
-          },
-            child: const Text('Temp Home Screen'),
+              child: const Text('Temp Home Screen'),
+            ),
           ),
         ],
-      )
+      ),
     );
   }
 }

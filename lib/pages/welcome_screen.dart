@@ -16,7 +16,7 @@ class WelcomeScreen extends StatelessWidget {
         mainAxisAlignment: MainAxisAlignment.start,
         children: [
           const Text(
-            'Welcome to your Food Tracker & Scanner',
+            'Welcome to your Food Tracker & Scanner app',
             style: TextStyle(
               fontSize: 24,
               fontWeight: FontWeight.bold,

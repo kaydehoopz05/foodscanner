@@ -4,7 +4,7 @@ import 'package:foodscanner/pages/signup_page.dart';
 import 'package:foodscanner/pages/login_page.dart';
 import 'package:foodscanner/pages/home_page.dart';
 import 'package:material_ui/material_ui.dart';
-import 'package:foodscanner/widgets/custom_scaffold.dart';
+import 'package:foodscanner/constants/custom_scaffold.dart';
 
 class WelcomeScreen extends StatelessWidget {
   const WelcomeScreen({super.key});

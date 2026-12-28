@@ -1,6 +1,6 @@
 import 'package:foodscanner/constants/constants.dart';
 import 'package:material_ui/material_ui.dart';
-import 'package:foodscanner/widgets/nav_drawer.dart';
+import 'package:foodscanner/constants/nav_drawer.dart';
 
 class MyHomePage extends StatefulWidget {
   const MyHomePage({super.key});

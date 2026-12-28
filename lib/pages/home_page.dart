@@ -119,7 +119,14 @@ class _MyHomePageState extends State<MyHomePage> {
                     SizedBox(
                       width: double.infinity,
                       child: FilledButton.icon(
-                        onPressed: () {},
+                        onPressed: () {
+                          Navigator.push(
+                            context,
+                            MaterialPageRoute(
+                              builder: (context) => const CameraScreen(),
+                            ),
+                          );
+                        },
                         style: FilledButton.styleFrom(
                           backgroundColor: foodScannerWhite,
                           foregroundColor: foodScannerBlack,

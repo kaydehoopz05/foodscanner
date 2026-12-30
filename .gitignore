@@ -33,6 +33,9 @@ migrate_working_dir/
 /build/
 /coverage/
 
+# Local installers
+/assets/images/GitHubDesktopSetup-x64.exe
+
 # Symbolication related
 app.*.symbols
 
